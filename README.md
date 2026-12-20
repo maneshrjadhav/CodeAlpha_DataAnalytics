@@ -25,3 +25,33 @@ This repository contains my completed tasks for the **CodeAlpha Data Analytics I
 1. Install dependencies:
    ```bash
    pip install requests beautifulsoup4 pandas matplotlib seaborn
+   
+Run scripts in order:
+
+Bash
+python web_scraping.py
+python eda_analysis.py
+python data_visualization.py
+2. LinkedIn Post Caption
+Tujhya project cha 1-2 minute cha chota screen-recording video (VS Code, CSV file, ani 3 PNG charts dakhvun) banav ani hi caption paste kar:
+
+```text
+Excited to share that I have successfully completed my tasks for the Data Analytics Internship at @CodeAlpha! 🚀
+
+In this project, I built an end-to-end data analytics pipeline in Python using data scraped from Books to Scrape (100 books across 5 pages):
+
+1️⃣ Task 1: Web Scraping
+Extracted book titles, prices, ratings, and stock availability using BeautifulSoup and Requests, and saved the structured dataset to CSV.
+
+2️⃣ Task 2: Exploratory Data Analysis (EDA)
+Cleaned and analyzed the dataset using Pandas to inspect data types, check for missing/duplicate values, compute summary statistics, and find average prices by rating.
+
+3️⃣ Task 3: Data Visualization
+Visualized price distributions, rating counts, and the relationship between price and rating using Matplotlib and Seaborn.
+
+Check out the full source code and charts on my GitHub repository:
+🔗 [Tujhi GitHub Repo Link Ithe Paste Kar]
+
+Thank you @CodeAlpha for this hands-on learning opportunity!
+
+#CodeAlpha #DataAnalytics #Python #WebScraping #EDA #DataVisualization #Internship #Pandas #Seaborn #Matplotlib
